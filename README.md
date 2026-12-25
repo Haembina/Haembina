@@ -9,7 +9,7 @@
 
 ## Tooling
 
-<a href="https://haembina.com/projects"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="images/tooling-dark-narrow.svg"><source media="(max-width: 600px)" srcset="images/tooling-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="images/tooling-dark.svg"><img alt="Tooling: watchcat, One panel showing the state of every repository at once. haembina-conventions, One rulebook every project here follows, and the gate that checks it. haembina-release, One command turns commits into a released version. haembina-modules, Everything two projects need, built once." src="images/tooling-light.svg" width="100%"></picture></a>
+<a href="https://haembina.com/projects"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="images/tooling-dark-narrow.svg"><source media="(max-width: 600px)" srcset="images/tooling-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="images/tooling-dark.svg"><img alt="Tooling: watchcat, A desktop app for keeping track of your Git repositories and the AI agents working in them. haembina-conventions, One rulebook every project here follows, and the gate that checks it. haembina-release, One command turns commits into a released version. haembina-modules, Everything two projects need, built once." src="images/tooling-light.svg" width="100%"></picture></a>
 
 ## Elsewhere
 
