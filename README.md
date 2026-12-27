@@ -1,7 +1,7 @@
 <!-- Written by scripts/render.mjs from profile.json and https://haembina.com; edit those, not this file. -->
 <a href="https://haembina.com"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="images/banner-dark-narrow.svg"><source media="(max-width: 600px)" srcset="images/banner-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg"><img alt="Haembina. I make apps, games and developer tools. Released on Google Play, the Chrome Web Store and GitHub." src="images/banner-light.svg" width="100%"></picture></a>
 
-<a href="https://haembina.com/work/sonarqube-dark-mode"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="images/newest-dark-narrow.svg"><source media="(max-width: 600px)" srcset="images/newest-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="images/newest-dark.svg"><img alt="Newest: SonarQube Dark Mode v1.6.0, released Dec 7, 2026" src="images/newest-light.svg" width="100%"></picture></a>
+<a href="https://haembina.com/work/sangria"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="images/newest-dark-narrow.svg"><source media="(max-width: 600px)" srcset="images/newest-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="images/newest-dark.svg"><img alt="Newest: Sangria v0.6.1, released Dec 26, 2026" src="images/newest-light.svg" width="100%"></picture></a>
 
 ## Projects
 
